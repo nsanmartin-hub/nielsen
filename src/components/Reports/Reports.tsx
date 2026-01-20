@@ -3,20 +3,18 @@ import { useSearchParams, useNavigate } from 'react-router-dom'
 import { useSearch } from '../../contexts/SearchContext'
 import { reports, channels, territories, Report } from '../../data/mockData'
 import ReportCard from './ReportCard'
-import DashboardModal from './DashboardModal'
 import ComingSoonModal from './ComingSoonModal'
 import './Reports.css'
 
 const Reports = () => {
   const navigate = useNavigate()
-  const [searchParams, setSearchParams] = useSearchParams()
+  const [searchParams] = useSearchParams()
   const selectedYear = parseInt(searchParams.get('year') || '2026')
   const selectedMonth = searchParams.get('month') || 'february'
   const { searchText } = useSearch()
   
   const [filterChannel, setFilterChannel] = useState<string>('All Channels')
   const [filterTerritory, setFilterTerritory] = useState<string>('Global View')
-  const [selectedReport, setSelectedReport] = useState<Report | null>(null)
   const [comingSoonReport, setComingSoonReport] = useState<Report | null>(null)
   const [isRefreshing, setIsRefreshing] = useState(false)
   const [showToast, setShowToast] = useState(false)
@@ -63,7 +61,7 @@ const Reports = () => {
     setIsRefreshing(false)
   }
 
-  const handleOpenDashboard = (report: Report) => {
+  const handleOpenDashboard = () => {
     // Todas las tarjetas redirigen a /reports/soci
     navigate('/reports/soci')
   }
@@ -186,7 +184,7 @@ const Reports = () => {
             <ReportCard
               key={report.id}
               report={report}
-              onOpenDashboard={() => handleOpenDashboard(report)}
+              onOpenDashboard={() => handleOpenDashboard()}
               onDownload={() => handleDownload(report)}
             />
           ))}

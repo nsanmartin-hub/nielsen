@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './Login.css'
-import { nielsenColors } from '../../theme/colors'
 
 const Login = () => {
   const navigate = useNavigate()

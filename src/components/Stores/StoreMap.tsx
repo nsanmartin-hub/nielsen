@@ -1,8 +1,8 @@
 import { useState, useMemo } from 'react'
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
-import { Icon, DivIcon } from 'leaflet'
+import { DivIcon } from 'leaflet'
 import 'leaflet/dist/leaflet.css'
-import { stores, Store, StoreTier, photoLabels } from '../../data/storeData'
+import { stores, Store, StoreTier } from '../../data/storeData'
 import StoreSidebar from './StoreSidebar'
 import StoreDetailPanel from './StoreDetailPanel'
 import './StoreMap.css'
@@ -150,7 +150,7 @@ const StoreMap = () => {
         </div>
 
         {/* Panel derecho */}
-        <StoreDetailPanel store={selectedStore} photoLabels={photoLabels} />
+        <StoreDetailPanel store={selectedStore} />
       </div>
     </div>
   )

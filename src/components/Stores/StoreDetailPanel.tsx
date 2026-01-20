@@ -6,10 +6,10 @@ import './StoreDetailPanel.css'
 
 interface StoreDetailPanelProps {
   store: Store | null
-  photoLabels: string[]
+  photoLabels?: string[]
 }
 
-const StoreDetailPanel = ({ store, photoLabels }: StoreDetailPanelProps) => {
+const StoreDetailPanel = ({ store }: StoreDetailPanelProps) => {
   const [isUploadModalOpen, setIsUploadModalOpen] = useState(false)
 
   const handleUploadPhoto = (photoType: string, file: File | null) => {
