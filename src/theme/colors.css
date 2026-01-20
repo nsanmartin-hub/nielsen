@@ -1,0 +1,28 @@
+/**
+ * Variables CSS para la paleta de colores corporativa Nielsen
+ */
+
+:root {
+  /* 🎯 Paleta base (corporativa) */
+  --nielsen-brand-primary: #003A8F;
+  --nielsen-brand-secondary: #0057B8;
+  --nielsen-brand-light: #E6F0FA;
+
+  /* 🎯 Neutros (estructura) */
+  --nielsen-neutrals-white: #FFFFFF;
+  --nielsen-neutrals-off-white: #FAFBFC;
+  --nielsen-neutrals-light-gray: #F4F6F8;
+  --nielsen-neutrals-medium-gray: #C7CCD1;
+  --nielsen-neutrals-gray: #6C757D;
+  --nielsen-neutrals-graphite: #2E2E2E;
+  --nielsen-neutrals-dark-gray: #2E2E2E;
+  
+  /* Brand variants */
+  --nielsen-brand-dark: #002868;
+
+  /* 🎯 Acentos (métricas y estados) */
+  --nielsen-accents-green: #2E7D32;
+  --nielsen-accents-amber: #F9A825;
+  --nielsen-accents-red: #C62828;
+  --nielsen-accents-violet: #6A1B9A;
+}

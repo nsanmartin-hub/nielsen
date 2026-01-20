@@ -1,0 +1,9 @@
+/* Estilos mínimos para KPIs - todo está inline en el componente */
+
+@media (max-width: 1400px) {
+  /* Este selector se aplicará si el componente usa className */
+}
+
+@media (max-width: 768px) {
+  /* Responsive para móviles si es necesario */
+}

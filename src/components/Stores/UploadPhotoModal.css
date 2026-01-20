@@ -1,0 +1,207 @@
+@import '../../theme/colors.css';
+
+.upload-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.upload-modal-content {
+  background-color: var(--nielsen-neutrals-white);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.upload-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.upload-modal-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+  margin: 0;
+}
+
+.upload-modal-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #6B7280;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+.upload-modal-close:hover {
+  background-color: #F3F4F6;
+  color: var(--nielsen-neutrals-dark-gray);
+}
+
+.upload-modal-body {
+  padding: 24px;
+}
+
+.upload-form-group {
+  margin-bottom: 20px;
+}
+
+.upload-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+  margin-bottom: 8px;
+}
+
+.upload-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--nielsen-neutrals-dark-gray);
+  background-color: var(--nielsen-neutrals-white);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-select:focus {
+  outline: none;
+  border-color: var(--nielsen-brand-secondary);
+  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.1);
+}
+
+.upload-file-wrapper {
+  position: relative;
+}
+
+.upload-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.upload-file-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 2px dashed #D1D5DB;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #6B7280;
+  background-color: #F9FAFB;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-file-label:hover {
+  border-color: var(--nielsen-brand-secondary);
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-secondary);
+}
+
+.upload-preview {
+  margin-top: 20px;
+}
+
+.upload-preview-container {
+  width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #E5E7EB;
+  background-color: #F9FAFB;
+}
+
+.upload-preview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.upload-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #E5E7EB;
+  background-color: #F9FAFB;
+  border-radius: 0 0 12px 12px;
+}
+
+.upload-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.upload-btn-cancel {
+  background-color: var(--nielsen-neutrals-white);
+  color: var(--nielsen-neutrals-dark-gray);
+  border: 1px solid #D1D5DB;
+}
+
+.upload-btn-cancel:hover {
+  background-color: #F3F4F6;
+}
+
+.upload-btn-submit {
+  background-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-neutrals-white);
+}
+
+.upload-btn-submit:hover:not(:disabled) {
+  background-color: var(--nielsen-brand-primary);
+}
+
+.upload-btn-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

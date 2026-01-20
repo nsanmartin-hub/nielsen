@@ -1,0 +1,90 @@
+@import '../../theme/colors.css';
+
+.tickets-filters {
+  background: var(--nielsen-neutrals-white);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filters-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.filter-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-graphite);
+  margin-bottom: 6px;
+}
+
+.filter-label svg {
+  color: var(--nielsen-brand-primary);
+}
+
+.filter-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--nielsen-neutrals-light-gray);
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--nielsen-neutrals-graphite);
+  background-color: var(--nielsen-neutrals-white);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-select:hover {
+  border-color: var(--nielsen-brand-primary);
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: var(--nielsen-brand-primary);
+  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.1);
+}
+
+.reset-filters-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: var(--nielsen-neutrals-white);
+  border: 1px solid var(--nielsen-neutrals-light-gray);
+  border-radius: 6px;
+  color: var(--nielsen-neutrals-gray);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.reset-filters-btn:hover {
+  background-color: rgba(220, 53, 69, 0.05);
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .filter-group {
+    min-width: 100%;
+  }
+
+  .reset-filters-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

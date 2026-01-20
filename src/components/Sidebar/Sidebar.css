@@ -1,0 +1,113 @@
+@import '../../theme/colors.css';
+
+.sidebar {
+  width: 280px;
+  background-color: var(--nielsen-neutrals-white);
+  border-right: 1px solid var(--nielsen-neutrals-medium-gray);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid var(--nielsen-neutrals-medium-gray);
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+  margin-bottom: 4px;
+}
+
+.sidebar-subtitle {
+  font-size: 13px;
+  color: var(--nielsen-neutrals-medium-gray);
+}
+
+.sidebar-content {
+  padding: 16px 0;
+}
+
+.period-group {
+  margin-bottom: 8px;
+}
+
+.period-year-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-align: left;
+}
+
+.period-year-header:hover {
+  background-color: var(--nielsen-brand-light);
+}
+
+.period-year-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+}
+
+.expand-icon {
+  color: var(--nielsen-neutrals-medium-gray);
+  transition: transform 0.2s ease;
+}
+
+.expand-icon.expanded {
+  transform: rotate(180deg);
+}
+
+.period-months {
+  display: flex;
+  flex-direction: column;
+}
+
+.period-month {
+  padding: 10px 20px 10px 40px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 14px;
+  color: var(--nielsen-neutrals-dark-gray);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.period-month:hover:not(.disabled) {
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-primary);
+}
+
+.period-month.selected {
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-secondary);
+  font-weight: 600;
+}
+
+.period-month.selected::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 16px;
+  background-color: var(--nielsen-brand-secondary);
+  border-radius: 2px;
+}
+
+.period-month.disabled {
+  color: var(--nielsen-neutrals-medium-gray);
+  cursor: not-allowed;
+  font-style: italic;
+}

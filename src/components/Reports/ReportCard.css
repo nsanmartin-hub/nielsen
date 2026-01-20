@@ -1,0 +1,125 @@
+@import '../../theme/colors.css';
+
+.report-card {
+  background-color: var(--nielsen-neutrals-white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+  border: 1px solid var(--nielsen-neutrals-medium-gray);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.report-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.report-thumbnail {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background-color: var(--nielsen-brand-light);
+}
+
+.report-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbnail-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--nielsen-brand-light);
+}
+
+.placeholder-icon {
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.placeholder-text {
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.report-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.report-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+  margin-bottom: 8px;
+}
+
+.report-description {
+  font-size: 14px;
+  color: var(--nielsen-neutrals-medium-gray);
+  line-height: 1.5;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.report-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.open-dashboard-button {
+  flex: 1;
+  padding: 10px 16px;
+  background-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-neutrals-white);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.open-dashboard-button:hover {
+  background-color: var(--nielsen-brand-primary);
+}
+
+.download-button {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--nielsen-neutrals-light-gray);
+  color: var(--nielsen-neutrals-dark-gray);
+  border: 1px solid var(--nielsen-neutrals-medium-gray);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.download-button:hover:not(.disabled) {
+  background-color: var(--nielsen-brand-light);
+  border-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-brand-secondary);
+}
+
+.download-button.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

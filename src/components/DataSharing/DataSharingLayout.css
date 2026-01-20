@@ -1,0 +1,15 @@
+@import '../../theme/colors.css';
+
+.data-sharing-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--nielsen-neutrals-light-gray);
+}
+
+.data-sharing-content {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--nielsen-neutrals-light-gray);
+}

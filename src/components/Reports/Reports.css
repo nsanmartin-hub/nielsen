@@ -1,0 +1,173 @@
+@import '../../theme/colors.css';
+
+.reports-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--nielsen-neutrals-medium-gray);
+  margin-bottom: 24px;
+}
+
+.breadcrumb-separator {
+  color: var(--nielsen-neutrals-medium-gray);
+}
+
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.reports-title-section {
+  flex: 1;
+}
+
+.reports-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--nielsen-neutrals-dark-gray);
+  margin-bottom: 8px;
+}
+
+.reports-description {
+  font-size: 16px;
+  color: var(--nielsen-neutrals-medium-gray);
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-neutrals-white);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.refresh-button:hover:not(:disabled) {
+  background-color: var(--nielsen-brand-primary);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 87, 184, 0.2);
+}
+
+.refresh-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.reports-filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-dark-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filter-select {
+  padding: 10px 14px;
+  border: 1.5px solid var(--nielsen-neutrals-medium-gray);
+  border-radius: 6px;
+  background-color: var(--nielsen-neutrals-white);
+  color: var(--nielsen-neutrals-dark-gray);
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+  min-width: 180px;
+}
+
+.filter-select:hover {
+  border-color: var(--nielsen-brand-secondary);
+}
+
+.filter-select:focus {
+  border-color: var(--nielsen-brand-secondary);
+  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.1);
+}
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  background-color: var(--nielsen-neutrals-white);
+  border-radius: 8px;
+  border: 1px solid var(--nielsen-neutrals-medium-gray);
+}
+
+.empty-state-text {
+  font-size: 16px;
+  color: var(--nielsen-neutrals-medium-gray);
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: var(--nielsen-neutrals-dark-gray);
+  color: var(--nielsen-neutrals-white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

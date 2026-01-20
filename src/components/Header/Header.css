@@ -1,0 +1,194 @@
+@import '../../theme/colors.css';
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 64px;
+  background-color: var(--nielsen-brand-primary);
+  color: var(--nielsen-neutrals-white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  position: relative;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon-small {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nielsen-neutrals-white);
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-white);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-item {
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--nielsen-neutrals-white);
+}
+
+.nav-item.active {
+  background-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-neutrals-white);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tickets-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: var(--nielsen-brand-secondary);
+  color: var(--nielsen-neutrals-white);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.tickets-btn:hover {
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-primary);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.tickets-btn:active {
+  transform: translateY(0);
+}
+
+.tickets-counters {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.ticket-counter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ticket-counter-total {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: var(--nielsen-neutrals-white);
+}
+
+.tickets-btn:hover .ticket-counter-total {
+  background-color: rgba(0, 87, 184, 0.2);
+  color: var(--nielsen-brand-primary);
+}
+
+.ticket-counter-open {
+  background-color: rgba(255, 193, 7, 0.9);
+  color: #000;
+}
+
+.tickets-btn:hover .ticket-counter-open {
+  background-color: #ffc107;
+}
+
+.ticket-counter-resolved {
+  background-color: rgba(40, 167, 69, 0.9);
+  color: var(--nielsen-neutrals-white);
+}
+
+.tickets-btn:hover .ticket-counter-resolved {
+  background-color: #28a745;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--nielsen-neutrals-white);
+  font-size: 14px;
+  width: 250px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.search-input:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--nielsen-brand-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nielsen-neutrals-white);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.user-avatar:hover {
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-primary);
+}

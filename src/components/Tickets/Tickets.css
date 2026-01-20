@@ -1,0 +1,119 @@
+@import '../../theme/colors.css';
+
+.tickets-container {
+  padding: 24px;
+  background-color: var(--nielsen-neutrals-off-white);
+  min-height: 100vh;
+}
+
+.tickets-header {
+  margin-bottom: 24px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--nielsen-neutrals-graphite);
+  margin: 0;
+}
+
+.page-description {
+  font-size: 14px;
+  color: var(--nielsen-neutrals-gray);
+  margin: 0;
+}
+
+.new-ticket-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: var(--nielsen-brand-primary);
+  color: var(--nielsen-neutrals-white);
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 87, 184, 0.3);
+}
+
+.new-ticket-btn:hover {
+  background-color: var(--nielsen-brand-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.4);
+}
+
+.new-ticket-btn:active {
+  transform: translateY(0);
+}
+
+/* Toast Notification */
+.toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background-color: #28a745;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 10001;
+  animation: slideInUp 0.3s ease, slideOutDown 0.3s ease 2.7s;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOutDown {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .tickets-container {
+    padding: 16px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .new-ticket-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+}

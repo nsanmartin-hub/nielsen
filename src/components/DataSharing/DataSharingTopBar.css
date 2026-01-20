@@ -1,0 +1,116 @@
+@import '../../theme/colors.css';
+
+.data-sharing-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 64px;
+  background-color: var(--nielsen-brand-primary);
+  color: var(--nielsen-neutrals-white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  position: relative;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon-small {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nielsen-neutrals-white);
+}
+
+.topbar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--nielsen-neutrals-white);
+}
+
+.topbar-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.breadcrumb-item {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-item:hover {
+  color: var(--nielsen-neutrals-white);
+}
+
+.breadcrumb-item.current {
+  color: var(--nielsen-neutrals-white);
+  cursor: default;
+  font-weight: 500;
+}
+
+.breadcrumb-separator {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.topbar-icon-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.topbar-icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--nielsen-neutrals-white);
+}
+
+.topbar-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--nielsen-brand-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nielsen-neutrals-white);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.topbar-avatar:hover {
+  background-color: var(--nielsen-brand-light);
+  color: var(--nielsen-brand-primary);
+}
